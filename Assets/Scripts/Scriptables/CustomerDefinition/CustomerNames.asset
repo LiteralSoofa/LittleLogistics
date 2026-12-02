@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de2b23f172744d13a2e8b814465bcb18, type: 3}
+  m_Name: CustomerNames
+  m_EditorClassIdentifier: LittleLogistics.Core::Scriptables.CustomerDefinition.CustomerNames
+  names:
+  - Steve
+  - Jack
+  - Anna
+  - John
+  - Michael
+  - Sarah
+  - David
+  - Emma
+  - Daniel
+  - Olivia
+  - James
+  - Sophia
+  - Robert
+  - Emily
+  - William
+  - Mia
+  - Thomas
+  - Big Chungus
+  - Henry
+  - Amelia
+  - Oliver
+  - Isabella
+  - Benjamin
+  - Ava
+  - Lucas
+  - Evelyn
+  - Alexander
+  - Harper
+  - Ethan
+  - Abigail
+  - Matthew
+  - Ella
+  - Joseph
+  - Grace
+  - Samuel
+  - Chloe
+  - Chad
+  - Lily
+  - Christopher
+  - Zoe
+  - Mario
+  - Hannah
+  - Anthony
+  - Victoria
+  - Ryan
+  - Natalie
+  - Nicholas
+  - Lucy
+  - The Rizzler
+  - Sofia
+  - Nathan
+  - Ruby
+  - Aaron
+  - Alice
+  - Dylan
+  - Violet
+  - Caleb
+  - Claire
+  - Isaac
+  - Stella
+  - Gabriel
+  - Audrey
+  - Leo
+  - Leah
+  - Julian
+  - Maya
+  - Adrian
+  - Elena
+  - Owen
+  - Naomi
+  - Isaiah
+  - Bella
+  - Connor
+  - Layla
+  - Eli
+  - Hazel
+  - Aaron
+  - Mila
+  - Jason
+  - Nora
+  - Liam
+  - Ellie
+  - Cameron
+  - Aurora
+  - Andrew the Guide
+  - Penelope
+  - Evan
+  - Luna
+  - Adam
+  - Ivy
+  - Charles
+  - Madison
+  - Thomas
+  - Aria
+  - Landon
+  - Scarlett
+  - Hunter
+  - Sadie
+  - Miles
+  - Willow
